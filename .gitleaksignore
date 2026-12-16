@@ -1,0 +1,7 @@
+# Verified false-positive historical findings (doc curl examples and unit test fixture)
+14289333c7334d1d7da5b22ecddb24417b43cd45:services/mcp/src/tools.test.ts:generic-api-key:1044
+6b142b8ed06048fed27a143d22fa892cc939b9a7:CONTRIBUTOR_GUIDE.md:curl-auth-header:36
+6b142b8ed06048fed27a143d22fa892cc939b9a7:README.md:curl-auth-header:95
+6b142b8ed06048fed27a143d22fa892cc939b9a7:README.md:curl-auth-header:97
+6b142b8ed06048fed27a143d22fa892cc939b9a7:README.md:curl-auth-header:100
+6b142b8ed06048fed27a143d22fa892cc939b9a7:README.md:curl-auth-header:101
